@@ -1,32 +1,80 @@
-# Class 7: Comprehensive Alignment Comparison - PPO vs DPO vs GRPO
+# Week 7: Fine-tuning with LoRA/QLoRA
 
-## 🎯 Overview
+**Machine Learning Engineer in Generative AI Era - Professional Homework Repository**
 
-Welcome to **Class 7: Comprehensive Alignment Comparison**! This educational module provides a hands-on exploration of the three major alignment methods used in modern language model training:
+Fine-tune LLMs for domain-specific research tasks using parameter-efficient methods.
 
-- **PPO (Proximal Policy Optimization)** - The classic RLHF approach used by ChatGPT
-- **DPO (Direct Preference Optimization)** - A simpler, more stable alternative
-- **GRPO (Group Relative Policy Optimization)** - The cutting-edge method for flexible alignment
+---
 
-## 🚀 Key Features
+## Overview
 
-- **Interactive Learning**: Step-by-step Jupyter notebooks with detailed explanations
-- **Hands-on Training**: Actual model training with simplified implementations
-- **Preference Annotation**: Build your own preference datasets with Gradio interfaces
-- **Method Comparison**: Side-by-side evaluation of all three alignment approaches
-- **Educational Focus**: Clear explanations of concepts, formulas, and trade-offs
-- **Production Ready**: Scales from educational examples to real-world applications
+### What You'll Build
 
-## 📁 File Structure
+Fine-tune a language model for your research agent:
+- **Synthetic Dataset Generation** with GPT-4
+- **LoRA/QLoRA Training** for efficient fine-tuning
+- **Domain Adaptation** for research tasks
+- **Evaluation Framework** to measure improvements
+- **Model Deployment** for inference
+
+### Why This Matters
+
+Fine-tuning adapts pre-trained models to your specific domain, improving performance on specialized tasks without the cost of training from scratch.
+
+---
+
+## Learning Objectives
+
+1. **✓ Generate Synthetic Training Data**
+2. **✓ Implement LoRA Fine-tuning**
+3. **✓ Train with QLoRA (Quantized)**
+4. **✓ Evaluate Model Performance**
+5. **✓ Deploy Fine-tuned Model**
+
+---
+
+## Installation
+
+```bash
+cd Week7_Homework
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env
+# Add your HuggingFace token to .env
+```
+
+---
+
+## Repository Structure
 
 ```
-class7/
-├── README.md                    # This comprehensive guide
-├── class7_1.py                 # Complete implementation with AlignmentComparisonManager
-├── class7_code.ipynb          # Interactive Jupyter notebook walkthrough
-├── class_7_Presentation.pdf   # Educational slides and concepts
-└── requirements.txt           # Python dependencies (if needed)
+Week7_Homework/
+├── notebooks/              # 8 modular notebooks
+├── src/                    # Fine-tuning modules
+├── outputs/                # Deliverables & checkpoints
+└── data/                   # Training datasets
 ```
+
+---
+
+## Grading Rubric
+
+**Total Points: 100**
+
+| Component | Points | Criteria |
+|-----------|--------|----------|
+| Dataset Generation | 20 | 500+ quality examples |
+| LoRA Implementation | 25 | Successful training |
+| Evaluation | 20 | Before/after comparison |
+| Domain Performance | 20 | Improved on research tasks |
+| Documentation | 10 | Complete deliverables |
+| Code Quality | 5 | Clean, reproducible |
+
+---
+
+**Version:** 1.0.0  
+**Maintained by:** Course Staff
 
 ## 🛠️ Setup Instructions
 

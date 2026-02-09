@@ -1,33 +1,27 @@
-# Week 5 SFT Resume AI Assistant - Requirements
-# Core dependencies for SFT training and Class 7 Alignment
+# Week 7: Fine-tuning with LoRA/QLoRA
+# Python 3.9+
 
-# PyTorch and ML frameworks
-torch>=2.0.0
-transformers>=4.30.0
-datasets>=2.12.0
-peft>=0.15.2
-accelerate>=0.20.0
-bitsandbytes>=0.39.0
-
-# Alignment and RL training (Class 7)
+# Fine-tuning frameworks
+transformers>=4.35.0
+peft>=0.6.0
 trl>=0.7.0
+accelerate>=0.24.0
+torch>=2.1.0
 
-# LangChain and document processing
-langchain>=0.0.200
-langchain-community>=0.0.10
-langchain-openai>=0.0.5
+# Datasets
+datasets>=2.14.0
 
-# OpenAI and environment
+# Synthetic data generation
 openai>=1.0.0
+
+# Utilities
 python-dotenv>=1.0.0
+tqdm>=4.66.0
+wandb>=0.15.0  # Optional: experiment tracking
 
-# Document processing
-PyPDF2>=3.0.0
-pypdf>=3.17.0
-
-# Vector stores and embeddings
-faiss-cpu>=1.7.4
-sentence-transformers>=2.2.0
+# Jupyter
+jupyter>=1.0.0
+ipykernel>=6.25.0
 
 # Audio processing (optional, for future voice features)
 torchaudio>=2.0.0
